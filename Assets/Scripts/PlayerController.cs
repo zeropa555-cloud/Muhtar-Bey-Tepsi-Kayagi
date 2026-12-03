@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · PlayerController.cs
+// Mekanik: Tepsiyi döndürme, hızlanma, zıplama; takla sayma, temiz iniş bonusu ve güçlendirme
+//          etkileri.
+// Neden:   Ders 39-55'ten (oyuncunun ana kontrolü); zıplama, temiz iniş ve karakter değerleri bizim
+//          eklerimiz.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.InputSystem;   // Ders 38: modern Input System'i bu script'e dahil eder
 

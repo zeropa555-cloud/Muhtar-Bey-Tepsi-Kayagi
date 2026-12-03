@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · FinishLine.cs
+// Mekanik: Bitiş çizgisi (iskeledeki flamalı fener): değince kazanma, parçacık ve sonuç.
+// Neden:   Ders 40-44'ten (kazanma koşulu); bitiş temaya göre iskele feneri yapıldı.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.SceneManagement;   // Ders 41: sahneleri yönetmek için (SceneManager)
 

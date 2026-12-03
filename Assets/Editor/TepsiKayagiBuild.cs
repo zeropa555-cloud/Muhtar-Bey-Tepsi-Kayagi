@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · TepsiKayagiBuild.cs
+// Mekanik: Editör aracı (Tepsi Kayağı > Build): Windows ve itch.io için WebGL build'ini tek tıkla
+//          alır.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: build ayarlarını her seferinde elle yapmamak ve
+//          itch.io'ya uygun WebGL çıkarmak için.
+// ============================================================================
+
 using System.IO;
 using System.Linq;
 using UnityEditor;

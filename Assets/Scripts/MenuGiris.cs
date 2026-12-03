@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · MenuGiris.cs
+// Mekanik: Menü açılınca başlık yukarıdan, düğmeler soldan sırayla içeri girer.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: menüye akıcı bir giriş animasyonu vermek için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 8: menü açılınca çocuklar sırayla içeri girer: adında "Başlık" geçenler yukarıdan

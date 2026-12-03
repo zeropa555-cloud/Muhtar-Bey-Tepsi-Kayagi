@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · KaymaSesi.cs
+// Mekanik: Tepsinin karda kayma sesi: yere değince başlar, havada susar, hıza göre yükselir ve
+//          incelir.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: hızı sesle de hissettirmek için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 4: tepsinin karda kayma sesi (döngü). Kar izi (ders 47) ile aynı mantık:

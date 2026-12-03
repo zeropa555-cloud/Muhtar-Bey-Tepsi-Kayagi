@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · TepsiKayagiKurulum.cs
+// Mekanik: Editör aracı (Tepsi Kayağı > Sahneyi Kur): sahneyi, objeleri ve ayarları ders ders kodla
+//          kurar.
+// Neden:   Sahne tekrar kurulabilir olsun, elle yapılan ayarlar ezilmesin; her ders yeni bir adım
+//          ekler.
+// ============================================================================
+
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEditor.SceneManagement;

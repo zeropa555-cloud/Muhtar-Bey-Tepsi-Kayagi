@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · SesIkonu.cs
+// Mekanik: Ayarlardaki ses kaydırıcısının ikonu: sıfırda sessiz ikonuna döner, ses açıldıkça büyür.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: ayarların görsel geri bildirim vermesi için.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.UI;
 

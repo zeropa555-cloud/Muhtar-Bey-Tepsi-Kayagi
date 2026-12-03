@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · KarakterYildizlari.cs
+// Mekanik: Karakter seçim kartında o karakterle kazanılan en çok yıldızı gösterir.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: her karakter için ayrı hedef koyup tekrar
+//          oynamayı ödüllendirmek için.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.UI;
 

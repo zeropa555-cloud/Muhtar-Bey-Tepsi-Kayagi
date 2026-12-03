@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · IlerlemeCubugu.cs
+// Mekanik: Ekranın üstünde iskeleye ne kadar kaldığını gösteren çubuk; karakter rozeti ve en uzak
+//          mesafe bayrağı.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: oyuncu hedefe ne kadar yaklaştığını ve kendi
+//          rekorunu görsün diye.
+// ============================================================================
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;

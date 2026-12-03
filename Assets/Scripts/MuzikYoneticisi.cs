@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · MuzikYoneticisi.cs
+// Mekanik: Menüde sakin, kayarken tempolu müzik; aralarında yumuşak geçiş, sahne yenilenince
+//          kesilmez.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: oyunun özgün müziğini durumlara göre çalmak
+//          için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 12: oyunun müziği. Menüde sakin parça, kayarken tempolu parça; aralarında yumuşak geçiş

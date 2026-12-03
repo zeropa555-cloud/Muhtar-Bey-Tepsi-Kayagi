@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · YavaslatanEngel.cs
+// Mekanik: Yumuşak engel (kar yığını): içinden geçersin ama hızın düşer.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: kaza kadar sert olmayan, kısa ama hissedilir bir
+//          ceza vermek için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 6: yumuşak engel (kar yığını). İçinden geçersin ama hızın düşer, "puf".

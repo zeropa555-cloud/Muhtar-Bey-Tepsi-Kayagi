@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · Engel.cs
+// Mekanik: Sert engel (çöp konteyneri, bank): üstüne düşersen kayarsın, yandan çarparsan kaza;
+//          zıplayarak aşılır.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: yokuşa beceri isteyen engeller koymak ve
+//          zıplamaya bir anlam vermek için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 6: sert engel (çöp konteyneri, bank). Üstüne düşersen üstünden kayıp geçersin,

@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · AnaMenu.cs
+// Mekanik: Ana menü: Oyna / Ayarlar / Çıkış ve en iyi puan; Tekrar Oyna ve Karakter Değiştir menüyü
+//          atlar.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: kurs sürümünde menü yoktu, oyun direkt
+//          başlıyordu; bitmiş bir oyun hissi için.
+// ============================================================================
+
 using System.Collections;
 using UnityEngine;
 using TMPro;

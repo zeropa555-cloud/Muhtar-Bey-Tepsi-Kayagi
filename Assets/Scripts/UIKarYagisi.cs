@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · UIKarYagisi.cs
+// Mekanik: Menüde arayüzün üstünde yağan kar (oyun dururken de çalışan UI taneleri).
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: parçacık sistemi Overlay Canvas'ta görünmediği
+//          için kış havasını menüye taşımak amacıyla.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.UI;
 

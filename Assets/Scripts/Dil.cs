@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · Dil.cs
+// Mekanik: Basit dil sistemi: her yazının anahtarı var, Dil.Al() seçili dildeki metni verir, seçim
+//          kaydedilir.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: tek bir sözlükle Türkçe / İngilizce desteği;
+//          yeni yazı = yeni satır.
+// ============================================================================
+
 using System;
 using System.Collections.Generic;
 using UnityEngine;

@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · PowerUpSO.cs
+// Mekanik: Güçlendirme verisi (ScriptableObject): tür, değer ve süre.
+// Neden:   Ders 52'den: veriyi mantıktan ayırmak; yeni güçlendirme = yeni dosya, kod değişmez.
+// ============================================================================
+
 using UnityEngine;
 
 // Ders 52: ScriptableObject = Inspector'da düzenlenen, proje klasöründe dosya olarak duran bir VERİ KABI.

@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · SesYoneticisi.cs
+// Mekanik: Oyunun tüm efekt seslerini tek yerden çalar (Kenney CC0 + kodla üretilen sesler).
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: sesleri tek yerde toplamak, Inspector'dan kolay
+//          değiştirmek için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 4: oyunun sesleri tek yerde. Diğer scriptler FindAnyObjectByType ile bulup çağırır

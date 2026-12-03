@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · KontrolIpucu.cs
+// Mekanik: İlk oyunda kontroller şeridi; kullanılan tuş yeşile döner, öğrenince bir daha çıkmaz.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: yazı duvarı olmadan kontrolleri oynarken
+//          öğretmek için.
+// ============================================================================
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;

@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · OyunHissi.cs
+// Mekanik: Oyun hissi: kazada ekran sarsıntısı, bitişte ağır çekim, hızlanınca kamera uzaklaşması.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: vuruşları ve hızı daha güçlü hissettirmek
+//          (juice) için.
+// ============================================================================
+
 using System.Collections;
 using UnityEngine;
 using Unity.Cinemachine;

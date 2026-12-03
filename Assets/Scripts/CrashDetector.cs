@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · CrashDetector.cs
+// Mekanik: Kafa zemine değerse kaza: ses, parçacık ve sonuç ekranı bir kez çalışır.
+// Neden:   Ders 40'tan (kaybetme koşulu); tek iş yapan ayrı script, çoklu tetiklenme hatası bizim
+//          ekimizle düzeltildi.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.SceneManagement;   // Ders 41
 

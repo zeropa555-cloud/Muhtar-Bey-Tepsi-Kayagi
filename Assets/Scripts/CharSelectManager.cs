@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · CharSelectManager.cs
+// Mekanik: Karakter seçim menüsü: seçilen karakterin görselini ve oynanış değerlerini oyuncuya
+//          verir.
+// Neden:   Ders 58'den; bizim ekimizle seçilen karakterin değerleri (CharacterSO) oyuna
+//          uygulanıyor.
+// ============================================================================
+
 using UnityEngine;
 
 // Ders 58: karakter seçim menüsü (Select Canvas üzerinde). "Car" araba değil, "Character" kısaltması.

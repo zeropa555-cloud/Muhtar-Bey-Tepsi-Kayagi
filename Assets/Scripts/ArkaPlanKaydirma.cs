@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · ArkaPlanKaydirma.cs
+// Mekanik: Katmanlı (parallax) İstanbul silüeti: uzak katman yavaş, yakın katman hızlı kayar,
+//          dikeyde kameraya kilitli.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: yokuşa derinlik hissi vermek ve İstanbul
+//          temasını hep ekranda tutmak için.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.Rendering;
 

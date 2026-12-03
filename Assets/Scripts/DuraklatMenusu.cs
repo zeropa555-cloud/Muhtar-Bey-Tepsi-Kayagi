@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · DuraklatMenusu.cs
+// Mekanik: Esc ile duraklatma: Devam / Yeniden başla / Ana menü / Ayarlar.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: oyuncu oyunu durdurabilsin diye; kurs sürümünde
+//          yoktu.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;

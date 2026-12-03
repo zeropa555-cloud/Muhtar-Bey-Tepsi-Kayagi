@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · CharacterSO.cs
+// Mekanik: Karakterlerin oynanış değerleri (ScriptableObject): Kerem çevik, Muhtar Bey ağır ama
+//          hızlı.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: karakter seçimi sadece görünüş değil, gerçek bir
+//          karar olsun diye.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 2: karakterlerin oynanış değerleri (ders 52'deki PowerUpSO gibi bir veri kabı).

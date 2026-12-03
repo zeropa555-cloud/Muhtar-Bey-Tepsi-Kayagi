@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · MenuKarakterHareketi.cs
+// Mekanik: Ana menüdeki karakteri yokuşta kayıyor ve tümsekten geçiyor gibi canlandırır.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: menüde oyunun ne olduğunu ilk bakışta göstermek
+//          için.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.UI;
 

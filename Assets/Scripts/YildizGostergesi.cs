@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · YildizGostergesi.cs
+// Mekanik: Sonuç kartındaki 3 yıldız sırayla dolar: büyüyerek oturur, parlar, her yıldızda daha tiz
+//          zil.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: puanı 1-3 yıldızla anlaşılır bir hedefe çevirmek
+//          için.
+// ============================================================================
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;

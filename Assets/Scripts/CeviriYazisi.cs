@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · CeviriYazisi.cs
+// Mekanik: Sabit bir arayüz yazısını seçili dile çevirir, dil değişince kendini yeniler.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: oyun Türkçe ve İngilizce oynanabilsin diye
+//          (Dil.cs ile birlikte).
+// ============================================================================
+
 using UnityEngine;
 using TMPro;
 

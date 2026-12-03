@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · PuanGeriBildirimi.cs
+// Mekanik: Karakterin üstünde "+100", "x2!", "Temiz iniş +50" gibi uçan yazılar oluşturur.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: takla ve inişleri oyuncuya anında ödüllendirmek
+//          için.
+// ============================================================================
+
 using UnityEngine;
 using TMPro;
 

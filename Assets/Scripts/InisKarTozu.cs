@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · InisKarTozu.cs
+// Mekanik: Sert inişte tepsinin altından iki yana kar sıçrar.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: (ders 44'ün yöntemiyle) inişi hissettirmek için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim eklememiz (ders 44'ün yöntemiyle): Kerem yüksekten kara sert inince tepsinin altından

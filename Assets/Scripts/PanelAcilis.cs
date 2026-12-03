@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · PanelAcilis.cs
+// Mekanik: Panel (Ayarlar, Duraklat, Sonuç) açılınca küçükten büyüyerek gelir.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: arayüz geçişlerini yumuşatmak için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 8: panel (Ayarlar, Duraklat, Sonuç kartı) açılınca küçükten "pat" diye büyüyerek gelir.

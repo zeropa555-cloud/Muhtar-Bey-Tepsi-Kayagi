@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · PuanBalonu.cs
+// Mekanik: Tek bir uçan puan yazısı: karakterin üstünde yükselir, solar, silinir.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: puanın nereden geldiğini anında göstermek için
+//          (PuanGeriBildirimi oluşturur).
+// ============================================================================
+
 using UnityEngine;
 using TMPro;
 

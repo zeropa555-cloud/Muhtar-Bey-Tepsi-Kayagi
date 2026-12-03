@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · SonucEkrani.cs
+// Mekanik: Bitiş / kaza sonuç kartı: puan, bitirme bonusu, en iyi puan ve yıldızlar.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: kurs sürümünde sahne direkt baştan başlıyordu,
+//          oyuncu puanını göremiyordu.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;

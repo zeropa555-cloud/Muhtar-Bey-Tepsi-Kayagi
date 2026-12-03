@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · KameraSiniri.cs
+// Mekanik: Kamera pistin sol ucunun ötesini göstermez; Cinemachine'den sonra kamerayı sınırlar.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: oyun başında pistin bittiği yerde boşluk
+//          görünüyordu, bunu kapatmak için.
+// ============================================================================
+
 using UnityEngine;
 
 // Bizim ek 11: kamera pistin sol ucunun ötesini göstermesin (karakter seçiminde ve oyun başında

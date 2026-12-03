@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · MenuArkaPlanHareketi.cs
+// Mekanik: Ana menü resmini yavaş yakınlaştırma (Ken Burns) ve fare parallax'ıyla canlandırır.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: menüyü durağan bir resim olmaktan çıkarmak için.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 

@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · ScoreManager.cs
+// Mekanik: Puanı tutar ve ekrandaki yazıyı günceller.
+// Neden:   Ders 50'den; tek iş yapan ayrı script, dil değişince yazı da yenileniyor.
+// ============================================================================
+
 using UnityEngine;
 using TMPro;   // Ders 50: TextMeshPro tiplerini (TMP_Text) kullanmak için
 

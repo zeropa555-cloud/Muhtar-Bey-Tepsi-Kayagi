@@ -1,3 +1,11 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · DugmeEfekti.cs
+// Mekanik: Düğme hissi: üstüne gelince büyüme ve ses, basınca ezilme, bekleyen ana düğmede nefes
+//          alma.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: menülerin canlı ve tıklanabilir hissettirmesi
+//          için.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;

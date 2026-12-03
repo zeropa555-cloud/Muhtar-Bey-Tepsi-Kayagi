@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · SnowTrail.cs
+// Mekanik: Karda kayarken tepsinin arkasından kar saçılır, havaya kalkınca durur.
+// Neden:   Ders 47'den: kaymayı görsel olarak hissettirmek için.
+// ============================================================================
+
 using UnityEngine;
 
 // Ders 47: Kerem karın üstünde kayarken tepsinin arkasından kar saçılır, havaya kalkınca durur.

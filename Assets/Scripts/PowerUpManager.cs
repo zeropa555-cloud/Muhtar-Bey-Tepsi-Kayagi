@@ -1,3 +1,9 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · PowerUpManager.cs
+// Mekanik: Toplanan güçlendirme (salep / simit): alınınca gizlenir, süre bitince etkiyi geri alır.
+// Neden:   Ders 53-54'ten; güçlendirmeler İstanbul kışına göre salep ve simit yapıldı.
+// ============================================================================
+
 using UnityEngine;
 
 // Ders 53: toplanacak güçlendirme nesnesinin (bizde salep / simit) mantığı.

@@ -1,3 +1,10 @@
+// ============================================================================
+// Muhtar Bey: Tepsi Kayağı · IkonYaziDuzeni.cs
+// Mekanik: Düğmedeki ikon + yazıyı grup olarak ortalar, yazı değiştikçe yeniden dizer.
+// Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: dil değişince yazı genişliği değişip ikon yazıya
+//          yapışıyordu; bunu düzeltmek için.
+// ============================================================================
+
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
