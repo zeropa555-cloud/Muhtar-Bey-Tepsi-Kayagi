@@ -175,6 +175,13 @@ public class PlayerController : MonoBehaviour
         {
             torqueAmount += powerUp.GetValueChange();
         }
+
+        // Bizim ek: güçlendirme alındığını yazıyla da söyle (sadece parçacık fark edilmiyordu)
+        if (puanGeriBildirimi != null)
+        {
+            string anahtar = powerUp.GetPowerUpType() == "speed" ? "salep_guc" : "simit_guc";
+            puanGeriBildirimi.Goster(Dil.Al(anahtar, Mathf.RoundToInt(powerUp.GetTime())), new Color(1f, 0.72f, 0.3f), 1.8f);
+        }
     }
 
     // Ders 54: ActivatePowerUp'ın tersi: süre bitince PowerUpManager çağırır, eklenen değer geri çıkar.

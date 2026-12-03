@@ -53,6 +53,8 @@ public static class Dil
         { "temiz_inis",        new[] { "Temiz iniş +{0}",           "Clean landing +{0}" } },
         { "zipla_ipucu",       new[] { "Space: zıpla!",             "Space: jump!" } },
         { "kar_yigini",        new[] { "Puf! Kar yığını",           "Poof! Snow pile" } },
+        { "salep_guc",         new[] { "Salep! Hız {0} sn",         "Salep! Speed {0}s" } },
+        { "simit_guc",         new[] { "Simit! Hızlı dönüş {0} sn", "Simit! Fast spins {0}s" } },
     };
 
     // Kurulum aracı için: eski Türkçe metinden anahtarı bulur (bazı yazıların eski hâlleri de var)
