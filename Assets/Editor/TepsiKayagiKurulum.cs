@@ -2727,9 +2727,13 @@ public static class TepsiKayagiKurulum
             Tasi(kart, "Efekt Etiketi", new Vector2(-150f, 140f), new Vector2(230f, 60f), new Vector2(-150f, 185f), new Vector2(230f, 60f));
             Tasi(kart, "Efekt Slider", new Vector2(145f, 140f), new Vector2(360f, 40f), new Vector2(145f, 185f), new Vector2(360f, 40f));
             Tasi(kart, "Efekt İkonu", new Vector2(-310f, 140f), new Vector2(62f, 62f), new Vector2(-310f, 185f), new Vector2(62f, 62f));
-            Tasi(kart, "Ortam Etiketi", new Vector2(-150f, 45f), new Vector2(230f, 60f), new Vector2(-150f, 95f), new Vector2(230f, 60f));
-            Tasi(kart, "Ortam Slider", new Vector2(145f, 45f), new Vector2(360f, 40f), new Vector2(145f, 95f), new Vector2(360f, 40f));
-            Tasi(kart, "Ortam İkonu", new Vector2(-310f, 45f), new Vector2(62f, 62f), new Vector2(-310f, 95f), new Vector2(62f, 62f));
+            // Müzik satırı eklendiyse Ortam zaten 45'te duruyor (ek 12); tekrar 95'e itme
+            if (kart.Find("Müzik Slider") == null)
+            {
+                Tasi(kart, "Ortam Etiketi", new Vector2(-150f, 45f), new Vector2(230f, 60f), new Vector2(-150f, 95f), new Vector2(230f, 60f));
+                Tasi(kart, "Ortam Slider", new Vector2(145f, 45f), new Vector2(360f, 40f), new Vector2(145f, 95f), new Vector2(360f, 40f));
+                Tasi(kart, "Ortam İkonu", new Vector2(-310f, 45f), new Vector2(62f, 62f), new Vector2(-310f, 95f), new Vector2(62f, 62f));
+            }
             Tasi(kart, "Sıfırla Button", new Vector2(0f, -65f), new Vector2(360f, 70f), new Vector2(0f, -95f), new Vector2(360f, 70f));
             Tasi(kart, "Geri Button", new Vector2(0f, -172f), new Vector2(300f, 95f), new Vector2(0f, -195f), new Vector2(300f, 95f));
 
@@ -2998,6 +3002,12 @@ public static class TepsiKayagiKurulum
         var ms = kart.Find("Müzik Slider");
         if (ms != null)
         {
+            // Onarım: eski sürümde ikinci "Sahneyi Kur" Ortam satırını 95'e geri itiyordu,
+            // Efekt satırıyla üst üste biniyordu. 95'te kalmışsa 45'e indir (elle taşıdıysan dokunmaz).
+            Tasi(kart, "Ortam Etiketi", new Vector2(-150f, 95f), new Vector2(230f, 60f), new Vector2(-150f, 45f), new Vector2(230f, 60f));
+            Tasi(kart, "Ortam Slider", new Vector2(145f, 95f), new Vector2(360f, 40f), new Vector2(145f, 45f), new Vector2(360f, 40f));
+            Tasi(kart, "Ortam İkonu", new Vector2(-310f, 95f), new Vector2(62f, 62f), new Vector2(-310f, 45f), new Vector2(62f, 62f));
+
             var s = ms.GetComponent<Slider>();
             AlanBagla(am, "muzikSlider", s);
             KaydiriciBagla(s, am.MuzikSesiDegisti);
