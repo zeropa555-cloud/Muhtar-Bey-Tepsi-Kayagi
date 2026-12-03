@@ -1,6 +1,7 @@
 // ============================================================================
 // Muhtar Bey: Tepsi Kayağı · KontrolIpucu.cs
-// Mekanik: İlk oyunda kontroller şeridi; kullanılan tuş yeşile döner, öğrenince bir daha çıkmaz.
+// Mekanik: İlk oyunda kontroller şeridi; kullanılan tuş yeşile döner, öğrenince bir daha çıkmaz
+//          (Ayarlar'da "En iyiyi sıfırla" deyince yeniden çıkar).
 // Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: yazı duvarı olmadan kontrolleri oynarken
 //          öğretmek için.
 // ============================================================================
@@ -13,6 +14,7 @@ using UnityEngine.UI;
 // Bizim ek 16: ilk oyunda ekranın altında kontroller şeridi: [←][→] Döndür · [↑] Hızlan · [Space] Zıpla
 // · [Esc] Duraklat. Kullanılan tuş zıplar ve yeşile döner (oyuncu öğrendiğini görür).
 // Üç ana hareket (döndür, hızlan, zıpla) kullanılınca ya da 9 sn oynanınca söner; bir daha çıkmaz
+// (AyarlarMenusu sıfırlayınca "IpucuGosterildi" silinir, şerit yeniden çıkar).
 // (PlayerPrefs "IpucuGosterildi"). Puan yazısıyla birlikte oyun başlarken açılır (Score Canvas).
 public class KontrolIpucu : MonoBehaviour
 {

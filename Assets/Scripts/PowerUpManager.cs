@@ -26,7 +26,7 @@ public class PowerUpManager : MonoBehaviour
         // Hoca FindFirstObjectByType diyor; Unity 6.5'ten beri eskidi, FindAnyObjectByType kullanıyoruz.
         player = FindAnyObjectByType<PlayerController>();
         spriteRenderer = GetComponent<SpriteRenderer>();
-        timeLeft = powerUp.GetTime();   // örn. Short Torque → 2 sn
+        timeLeft = powerUp.GetTime();   // örn. Short Torque → 5 sn (kursta 2 sn; çok kısa kaldı, hissedilmiyordu)
         sesYoneticisi = FindAnyObjectByType<SesYoneticisi>();   // Bizim ek 4
     }
 

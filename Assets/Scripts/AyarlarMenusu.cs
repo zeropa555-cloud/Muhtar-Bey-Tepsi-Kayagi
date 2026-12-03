@@ -1,7 +1,8 @@
 // ============================================================================
 // Muhtar Bey: Tepsi Kayağı · AyarlarMenusu.cs
 // Mekanik: Ayarlar penceresi: müzik / efekt / ortam ses kaydırıcıları, dil seçimi, en iyiyi
-//          sıfırlama; menüden ve duraklatmadan açılır.
+//          sıfırlama (rekorlar, yıldızlar, en uzak mesafe ve kontrol ipucu); menüden ve
+//          duraklatmadan açılır.
 // Neden:   Kurs (Snow Surfer) üstüne bizim ekimiz: oyuncunun sesi ve dili kendisi ayarlayabilsin
 //          diye.
 // ============================================================================
