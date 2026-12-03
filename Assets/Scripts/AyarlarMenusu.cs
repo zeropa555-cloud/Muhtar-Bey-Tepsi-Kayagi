@@ -106,6 +106,7 @@ public class AyarlarMenusu : MonoBehaviour
             PlayerPrefs.DeleteKey("Yildiz_" + k);
             PlayerPrefs.DeleteKey("EnUzak_" + k);   // ek 14
         }
+        PlayerPrefs.DeleteKey("IpucuGosterildi");   // ek 16: sıfırlayınca kontrol ipucu da baştan çıksın
         PlayerPrefs.Save();
         var ana = FindAnyObjectByType<AnaMenu>();
         if (ana != null) ana.EnIyiyiYaz();
