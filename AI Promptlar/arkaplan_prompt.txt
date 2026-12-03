@@ -1,0 +1,11 @@
+TEK PROMPT - Arka plan katmanlari (paralaks): uzak siluet, orta ev sirasi, yakin duvar
+Yukle: arkaplan_yerlesim.png + mobil_nesne_stili.png + karakterler_mobil.png + mobil_veletler.png
+Cikan gorseli bana gonder; ben katmanlari kesip uclarini kesintisiz yapar, Assets/Art/ArkaPlan/ altina koyarim.
+------------------------------------------------------------
+Create ONE game background sheet (landscape 1536x1024 PNG) with exactly 3 horizontal parallax layers for a 2D side-scroller sledding game set in an old Istanbul neighborhood on a snowy winter day. Use the EXACT art style of the attached mobile game images ("mobil_nesne_stili", "mobil_veletler") and the characters that will ride in front of it ("karakterler_mobil"): very simple flat geometric shapes, every shape split into a lit half and a shadow half, few large planes, clean silhouettes, minimal detail. Each layer fills the full width of its numbered strip in the attached layout image, seen exactly from the side, with a perfectly flat straight bottom edge on the red ground line. Above each layer: empty/transparent sky.
+1: FAR layer: a soft silhouette of the Istanbul skyline across the water: domes, thin minarets, a round stone tower, hills with tiny houses, all in pale snowy blue-grey tones with very low contrast (distant, misty), snow on the domes and roofs.
+2: MIDDLE layer: a continuous row of old wooden Istanbul houses with bay windows (cumba), 2-3 storeys, different heights, in muted burnt orange, cream, teal, brick red and mustard, thick snow on every roof and window sill, some warm yellow lit windows, small chimneys. Slightly desaturated so the characters in front stand out.
+3: NEAR layer: a low snowy garden stone wall with a few snow-covered bushes and an old wooden fence, darker tones, shorter than the houses.
+Each layer must look the same along its whole width so it can repeat left-to-right: no single huge unique landmark, nothing cut off at the left and right ends, even height distribution.
+Style: NO outlines, no gradients, no texture, no people, no cars, no text, no signs.
+Transparent background (if not possible: plain flat light grey). Do NOT draw the boxes, labels or the red line from the layout image.

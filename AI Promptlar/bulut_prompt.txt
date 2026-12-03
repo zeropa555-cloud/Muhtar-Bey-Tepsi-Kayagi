@@ -1,0 +1,10 @@
+TEK PROMPT - Bulutlar + kis gunesi (mobil stil)
+Yukle: bulut_yerlesim.png + yeni_arkaplan.png + yeni_nesneler.png + sahne_onizleme.png
+------------------------------------------------------------
+Create ONE game asset sheet (landscape 1536x1024 PNG) with exactly 5 sky elements for a 2D side-scroller sledding game on a snowy winter day in Istanbul, each inside its own numbered box of the attached layout image. Use the EXACT art style of the attached "yeni_arkaplan" and "yeni_nesneler" (same game): very simple flat geometric shapes, every shape split into a lit half and a shadow half, few large planes, minimal detail, NO outlines, no gradients, no texture. The clouds will float in front of the pale blue sky shown in "sahne_onizleme", so they must stay readable on it.
+1: a big fluffy winter cloud made of a few large rounded-angular puffs, flat bottom, white top half and a pale grey-blue lower/shadow half.
+2: a medium cloud, same style, different shape.
+3: a small cloud, same style.
+4: a long thin flat cloud stretched horizontally, same style.
+5: a pale low winter sun: a simple flat cream-yellow disc with a slightly darker half, soft and calm (not bright orange), no rays.
+Transparent background (if not possible: plain flat light grey). Do NOT draw the boxes, numbers or labels from the layout image. No text, no birds, no snowflakes, no shadows.

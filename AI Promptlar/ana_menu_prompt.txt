@@ -1,0 +1,35 @@
+MUHTAR BEY: TEPSİ KAYAĞI — Menü görselleri (ChatGPT)
+Yüklenecek referanslar: menu_referans.png, kerem.png, muhtar_bey.png
+Sıra: 1) Prompt A (tasarım fikri, 3 ekran) → 2) Prompt B (yazısız arka plan, oyuna girecek) → 3) Prompt C (logo, isteğe bağlı)
+
+=== PROMPT A: Menü ekranlarının tasarımı (mockup, fikir için) ===
+Use the attached reference sheet and the two character images as the strict style and character guide. Design UI mockups for the 2D winter sledding game "Muhtar Bey: Tepsi Kayağı". Show 3 screens side by side or as 3 separate images, each 16:9 (1920x1080).
+
+Shared style: flat-shaded low-poly vector look like the reference, no outlines on art, soft winter daylight, pastel sky blue (#B3CCE3). UI elements: chunky rounded cream/snow-white cards and buttons with a little snow resting on top, warm orange primary button (#EF9F27) with dark brown text (#412402), secondary buttons cream with brown text, chunky rounded bold font, golden-yellow to orange gradient titles with dark brown outline. Only ONE highlighted (orange) button per screen. Large touch-friendly buttons, high contrast, clean spacing.
+
+SCREEN 1 — MAIN MENU: background is the snowy old Istanbul neighborhood slope (misty skyline with domes, minarets and Galata Tower over the Bosphorus, colorful snowy wooden houses with yellow windows, stone wall, snowman with red fez, green street lamp with a red flag). Kerem (silver baklava tray) and Muhtar Bey (copper baklava tray) sliding down the slope on the RIGHT side. LEFT side: small line "MUHTAR BEY" above big title "TEPSİ KAYAĞI"; below it a vertical stack of buttons: "OYNA" (orange, largest), "AYARLAR", "ÇIKIŞ" (cream); under them a small pill "En iyi: 2450" with a golden trophy icon. Bottom right corner small: speaker icon and "v1.0".
+
+SCREEN 2 — SETTINGS: the main menu background dimmed with a dark blue overlay; centered cream card titled "AYARLAR" with two sliders "Efekt sesi" and "Ortam sesi" (orange slider handles), a small text button "En iyiyi sıfırla", and an orange "GERİ" button.
+
+SCREEN 3 — PAUSE: the game scene (character on the snowy slope, score "Puan: 1200" at top center) dimmed with a dark blue overlay; centered cream card titled "DURAKLATILDI" with buttons "DEVAM" (orange), "YENİDEN BAŞLA", "ANA MENÜ" (cream).
+
+=== PROMPT B: Ana menü arka planı (YAZISIZ, oyuna girecek) ===
+Use the attached reference sheet as the strict style and character guide. Create the main menu background illustration for a 2D side-scrolling winter sledding game called "Muhtar Bey: Tepsi Kayağı".
+
+Style: exactly match the reference: flat-shaded low-poly vector look, clean geometric facets, no outlines, soft winter daylight, pastel sky blue (#B3CCE3), muted snow whites and light blues, warm accents (red scarves, yellow windows, copper tray). Same proportions and faces as the two reference characters. No photorealism, no 3D render, no painterly texture.
+
+Scene: a snowy, steep old Istanbul neighborhood street seen from the side, sloping down from upper right to lower left. In the far background the misty Istanbul skyline (domes, minarets, Galata Tower) above a calm blue Bosphorus strip. Mid-ground: colorful snow-covered wooden mahalle houses with glowing yellow windows. Foreground: the snowy slope with a stone wall and small wooden fence, a snowman wearing a red fez, a green street lamp with a small red flag.
+
+Characters (right half of the image): Kerem (young man, messy brown hair, yellow t-shirt, long red scarf, brown gloves, jeans) surfing down the slope standing on a silver baklava tray, and right behind him Muhtar Bey (older man, grey flat cap, grey hair, black mustache, brown vest over cream shirt, red scarf) on a copper baklava tray, holding his cap with one hand. Both in dynamic sliding poses, scarves flying, little snow sprays behind the trays. Fun, energetic, friendly mood.
+
+Composition: wide 16:9 landscape. Keep the LEFT 45% of the image calm and uncluttered (mostly sky, soft distant skyline and gentle snow slope) because the game title and menu buttons will be placed there later. Characters, houses and details concentrated on the right side. Light falling snowflakes.
+
+IMPORTANT: absolutely NO text, NO letters, NO logo, NO buttons, NO UI in the image.
+
+=== PROMPT C (isteğe bağlı): Logo ===
+Using the same flat low-poly winter style as the reference sheet, design a game logo on a transparent background with the exact text "TEPSİ KAYAĞI" (Turkish letters: dotted capital İ, Ğ with a breve) and a smaller line above it "MUHTAR BEY". Chunky rounded bold letters, golden-yellow to warm orange vertical gradient fill, dark brown outline, a little snow cap sitting on top of the letters, a small baklava tray shape under the text. Centered, no other text, no background scene.
+
+NOTLAR
+- Prompt A sadece fikir: Türkçe harfler bozuk çıkabilir, sorun değil; gerçek yazılar Unity'de Paytone One ile.
+- Prompt B oyuna girecek resim: yazı/düğme OLMAMALI, sol taraf boş kalmalı.
+- Logoda İ/Ğ bozuksa logoyu kullanmayız, başlığı Unity'de yazarız.

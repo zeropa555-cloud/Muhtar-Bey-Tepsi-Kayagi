@@ -1,0 +1,11 @@
+TEK PROMPT - Pist dokulari (kar + kaldirim kenari, dolgu, derin dolgu)
+Yukle: pist_yerlesim.png + STIL_C_mahalle_sahnesi.png + 00_stil_karti.png + pist_benim_ornek.png
+Cikan gorseli bana gonder; ben kenarlari kesintisiz (tileable) yapip Assets/Art/Pist/ altina koyarim.
+------------------------------------------------------------
+Create ONE game texture sheet (landscape 1536x1024 PNG) for the ground of a 2D side-scroller sledding game set in the SAME old Istanbul neighborhood as the attached street scene and style card, on a snowy winter day. Match their flat low-poly look exactly. Place exactly 3 textures, each filling its numbered box of the attached layout image completely, edge to edge:
+1: a long horizontal GROUND EDGE strip seen perfectly from the side (no perspective, no tilt). Top part (about 40% of the height): a thick layer of fresh snow with a gently bumpy top line, white facets with pale icy-blue shadow facets on its lower side, a few soft snow drips hanging over the stones. Bottom part (about 60%): old Istanbul cobblestones (Arnavut kaldirimi) in warm grey-brown tones, like the sidewalk in the attached street scene, in regular rows. The pattern must look the same along the whole length so it can repeat left-to-right without a visible seam: same height everywhere, no big unique details, nothing touching or cut at the left and right ends. Above the snow: empty.
+2: a square FILL texture of only the same cobblestones (no snow), regular rows, evenly lit, so it can repeat in all four directions without seams.
+3: a square DEEP FILL texture: darker packed earth with a few small stones, flat and even, can repeat in all directions.
+The attached small image "pist_benim_ornek" only shows the idea of item 1 (snow on top of stones); make it look much better in the style of the street scene.
+Style: flat low-poly faceted, angular planes, light and dark facets, NO outlines, no gradients, no texture noise, no lighting from one side, no shadows from objects. Palette: warm grey, grey-brown, cream, snow white, pale icy blue.
+Transparent background outside the boxes (if not possible: plain flat light grey). Do NOT draw the boxes, numbers or labels from the layout image. No text, no objects, no plants, no people.

@@ -1,0 +1,13 @@
+Sesler / Sounds
+- inis_1-3.ogg, kaza_tepsi.ogg, bitis_can.ogg: Kenney "Impact Sounds" (CC0 1.0) - www.kenney.nl
+- guclendirme.wav: Kenney "Interface Sounds" (CC0 1.0) - www.kenney.nl
+- kazandin.ogg, kaybettin.ogg: Kenney "Music Jingles" (CC0 1.0) - www.kenney.nl
+- kar_kayma.wav, takla_vus.wav, ruzgar.wav: Claude tarafından kodla üretildi (Python/numpy), kısıtsız.
+CC0: ticari dahil serbest kullanım, atıf zorunlu değil (Kenney'e teşekkür iyi olur).
+
+- dugme_uzerine.wav (tick_002), dugme_tik.wav (select_001): Kenney Interface Sounds, CC0 (kenney.nl), Calinou/kenney-interface-sounds deposu üzerinden.
+- yildiz_1.wav, yildiz_2.wav, yildiz_3.wav: Claude tarafından kodla üretildi (Python/numpy, çan sesi), kısıtsız.
+
+Müzik / Music
+- Assets/Muzik/menu_muzigi.wav, oyun_muzigi.wav: Muhammed Aliyev tarafından oyun için özgün olarak yapıldı. Tüm hakları saklıdır.
+  Original music made for this game by Muhammed Aliyev. All rights reserved.

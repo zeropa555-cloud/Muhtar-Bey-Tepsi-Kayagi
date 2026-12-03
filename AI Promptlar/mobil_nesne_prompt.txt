@@ -1,0 +1,15 @@
+TEK PROMPT - Nesneler MOBIL STILDE (karakterlerle ayni)
+Yukle: nesne_yerlesim.png + mobil_nesne_stili.png + karakterler_mobil.png + eski_nesneler.png
+------------------------------------------------------------
+Redraw exactly 9 game objects for a 2D side-scroller sledding game on ONE sheet (landscape 1536x1024 PNG), each inside its own numbered box of the attached layout image. Use the EXACT art style of the attached "mobil_nesne_stili" (objects from the same mobile game) and "karakterler_mobil" (the two characters that will stand next to these objects): very simple flat geometric shapes, each object split into a lit half and a shadow half (one light flat tone, one darker flat tone), few large planes instead of many small facets, clean strong silhouettes, minimal detail, NO outlines, no gradients, no texture. Take ONLY the content (what each object is) from "eski_nesneler"; ignore its more detailed faceted style. Everything seen from the side.
+1: a steaming paper cup of hot salep with cinnamon on top, red stripe on the cup.
+2: a single golden sesame simit (bagel ring).
+3: a low wide snow pile.
+4: a tall dark-green cypress tree with snow on its branches.
+5: an old dark-green iron street lamp with a warm yellow light and a small red triangular pennant flag near the top.
+6: a big plane tree (cinar) with bare branches covered in snow.
+7: a snowman with coal buttons, a carrot nose and a small red fez on his head.
+8: a green street dumpster with a thick layer of snow on its lid.
+9: a long low wooden park bench covered with snow.
+Snow: flat white with a pale icy-blue shadow half. Colors: same palette as the characters (mustard yellow, brick red, navy, brown, teal, dark green, warm grey, cream).
+Transparent background (if not possible: plain flat light grey). Do NOT draw the boxes, numbers or labels from the layout image. No text, no logos, no cast shadows, no ground under the objects.

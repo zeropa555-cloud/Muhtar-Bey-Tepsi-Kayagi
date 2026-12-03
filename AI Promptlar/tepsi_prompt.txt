@@ -1,0 +1,18 @@
+TEK PROMPT - Tepsi Kayagi karakterler + nesneler (11 parca)
+Yukle: tepsi_yerlesim.png + 00_stil_karti.png + STIL_C_mahalle_sahnesi.png + menu_onizleme.png
+Cikan gorseli bana gonder, ben kesip Assets/Art/ altina koyarim.
+------------------------------------------------------------
+Create ONE game asset sheet (landscape 1536x1024 PNG) for a 2D side-view sledding game set in the SAME old Istanbul neighborhood as the attached style card, street scene and menu preview, but on a snowy winter day. Match their look exactly. Place exactly 11 separate items, each inside its own numbered box of the attached layout image, with empty space between them. Everything is seen exactly from the SIDE (side-scroller view), characters face RIGHT.
+1: "Kartopu Kerem", a cheerful 10-year-old neighborhood boy sliding on a round silver Turkish tea tray (cay tepsisi, thin decorative rim, seen from the side as a flat thin ellipse). He sits on the tray leaning forward, knees up, mittens gripping the rim. Red knitted beanie with a pom-pom, long mustard-yellow scarf flapping behind him, navy-blue puffer coat, brown mittens, rosy cheeks, big grin. The tray is fully under him and touches the bottom of the box.
+2: "Muhtar Bey", a plump middle-aged neighborhood head man with a thick black mustache, grey flat cap, brown wool vest over a white shirt, red scarf, sitting on a bigger round copper tea tray, holding his cap with one hand, surprised but happy face. Same side view, same pose idea as item 1, tray touches the bottom of the box.
+3: a steaming cup of hot salep with cinnamon on top (power drink), small paper cup with a red stripe.
+4: a single golden sesame simit (bagel ring), slightly tilted.
+5: a low wide snow pile with a few lumps.
+6: a tall dark-green cypress tree with snow on its branches.
+7: a big plane tree (cinar) with bare branches covered in snow.
+8: an old dark-green iron street lamp (warm yellow light) with a small red triangular pennant flag tied near the top (finish line marker).
+9: a snowman with a coal-button face, carrot nose and a small red fez (fes) on his head.
+10: a green street dumpster (same as the style card) with a thick layer of snow on its lid.
+11: a wooden park bench covered with snow, long and low.
+Style: flat low-poly faceted illustration, angular planes, every shape split into a light and a dark facet, NO outlines, no gradients, no texture. Palette: burnt orange, brick red, teal, mustard yellow, navy blue, cream, olive green, warm grey, and for snow: white with pale icy-blue shadow facets.
+Transparent background (if not possible: plain flat light grey). Do NOT draw the boxes, numbers or labels from the layout image; use it only for positions. No text, no letters, no logos, no cast shadows, no ground under the items.
